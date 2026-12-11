@@ -91,7 +91,7 @@ Colors colorsFor(const CardStyle &s)
 	if (!s.autoTextColor) {
 		c.text = s.textColor;
 		QColor l = s.textColor;
-		l.setAlphaF(0.75);
+		l.setAlphaF(0.75f);
 		c.label = l;
 	}
 	return c;
@@ -308,7 +308,7 @@ RenderedCard renderCard(const CardStyle &s, const CardContent &content, QSize ca
 		QPainterPath pill;
 		pill.addRoundedRect(QRectF(x0, by, w, h), h / 2.0, h / 2.0);
 		QColor pc = col.text;
-		pc.setAlphaF(0.12);
+		pc.setAlphaF(0.12f);
 		p.fillPath(pill, pc);
 		p.setFont(bf);
 		p.setPen(col.text);
@@ -326,7 +326,7 @@ RenderedCard renderCard(const CardStyle &s, const CardContent &content, QSize ca
 		drawText(QRect(left + colW + gap, ty, colW, textH), content.text2, tf, col.text, flags);
 		// divider
 		QColor dc = col.text;
-		dc.setAlphaF(0.18);
+		dc.setAlphaF(0.18f);
 		p.fillRect(QRectF(left + colW + gap / 2.0 - k, ty, 2 * k, textH - badgeH), dc);
 	} else {
 		drawBadge(left, top, innerW, content.badge);

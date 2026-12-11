@@ -609,7 +609,7 @@ void WorshipTab::reloadLibrary(const QString &selectPath)
 		auto *item = new QTreeWidgetItem({songs_[i].title, songs_[i].author});
 		item->setData(0, Qt::UserRole, i);
 		QColor authorColor = palette().color(QPalette::Text);
-		authorColor.setAlphaF(0.55);
+		authorColor.setAlphaF(0.55f);
 		item->setForeground(1, authorColor);
 		library_->addTopLevelItem(item);
 		if (songs_[i].path == keep)
