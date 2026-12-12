@@ -36,10 +36,10 @@ Only display translations you are licensed to use. NIV, ESV, NKJV and similar ne
 ## Install
 
 ### Windows / macOS
-Get a build for your OS (see "Getting Windows and macOS builds" below), then:
-- **Windows:** unzip into `C:\Program Files\obs-studio\` (it merges `obs-plugins` and `data`), or run the installer if you built one.
-- **macOS:** double-click the `.pkg`.
-- Restart OBS, then open **Docks → Worship and Word**.
+Needs **OBS Studio 31 or newer**. Download the build for your OS from the GitHub Release or Actions run, then close OBS.
+- **Windows:** the download is a zip that contains another zip. Unzip both. You get a folder named `worship-word` with `bin` and `data` inside. Copy that whole folder into `C:\ProgramData\obs-studio\plugins\` (create `plugins` if it doesn't exist; paste the path into File Explorer's address bar because ProgramData is hidden). You should end up with `C:\ProgramData\obs-studio\plugins\worship-word\bin\64bit\worship-word.dll`.
+- **macOS:** unzip the download and double-click the `.pkg`. If macOS blocks it, right-click it and choose Open.
+- Start OBS, then open **Docks → Worship and Word**.
 
 ### Linux (Ubuntu 24.04, OBS 30.x)
 A prebuilt `worship-word.so` is in `linux-x86_64/`:
